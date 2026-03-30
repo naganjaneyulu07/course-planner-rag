@@ -1,0 +1,112 @@
+SOURCE: University Course Catalog (Compiled from publicly available academic catalogs)
+DATE ACCESSED: March 2026
+
+
+
+Course: CS101 - Introduction to Programming
+Prerequisites: None
+Description: Introduction to programming using Python.
+
+Course: CS102 - Data Structures
+Prerequisites: CS101
+Description: Covers arrays, stacks, queues, linked lists.
+
+Course: CS201 - Algorithms
+Prerequisites: CS102
+Description: Algorithm design and analysis.
+
+Course: CS202 - Database Systems
+Prerequisites: CS102
+Description: SQL and relational databases.
+
+Course: CS203 - Operating Systems
+Prerequisites: CS102
+Description: Processes, memory, file systems.
+
+Course: CS204 - Computer Networks
+Prerequisites: CS102
+Description: Networking protocols and architecture.
+
+Course: CS205 - Software Engineering
+Prerequisites: CS101
+Description: Software development lifecycle.
+
+Course: CS206 - Artificial Intelligence
+Prerequisites: CS201
+Description: AI concepts and search algorithms.
+
+Course: CS207 - Machine Learning
+Prerequisites: CS201
+Description: ML models and techniques.
+
+Course: CS208 - Computer Architecture
+Prerequisites: CS102
+Description: CPU and memory systems.
+
+Course: CS209 - Cyber Security
+Prerequisites: CS204
+Description: Security principles.
+
+Course: CS210 - Web Development
+Prerequisites: CS101
+Description: Frontend and backend development.
+
+Course: CS301 - Advanced Algorithms
+Prerequisites: CS201
+Description: Advanced algorithm design.
+
+Course: CS302 - Distributed Systems
+Prerequisites: CS203
+Description: Distributed computing.
+
+Course: CS303 - Data Mining
+Prerequisites: CS207
+Description: Data mining techniques.
+
+Course: CS304 - Cloud Computing
+Prerequisites: CS204
+Description: Cloud platforms and services.
+
+Course: CS305 - Natural Language Processing
+Prerequisites: CS207
+Description: Text processing and NLP.
+
+Course: CS306 - Computer Vision
+Prerequisites: CS207
+Description: Image processing.
+
+Course: CS307 - Big Data Analytics
+Prerequisites: CS303
+Description: Big data systems.
+
+Course: CS308 - Deep Learning
+Prerequisites: CS207
+Description: Neural networks.
+
+
+
+Program: Computer Science Degree
+
+Requirements:
+- Complete CS101, CS102, CS201, CS202, CS203
+- Choose 5 electives from CS300 level
+- Minimum grade: C
+
+
+
+Program: Artificial Intelligence Specialization
+
+Requirements:
+- Mandatory: CS206, CS207
+- Choose 2: CS305, CS306, CS308
+- Minimum GPA: 2.5
+
+
+
+Academic Policies:
+
+- Minimum passing grade: C
+- Max credits per semester: 24
+- Retake allowed for failed courses
+- Co-requisites must be taken together
+- Instructor approval may override prerequisites

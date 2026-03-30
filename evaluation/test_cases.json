@@ -1,0 +1,31 @@
+[
+  {"question": "Can I take CS201 after CS101?"},
+  {"question": "Can I take CS201 after CS102?"},
+  {"question": "Can I take CS207 after CS201?"},
+  {"question": "Can I take CS207 after CS102?"},
+  {"question": "Can I take CS202 after CS102?"},
+  {"question": "Can I take CS301 after CS201?"},
+  {"question": "Can I take CS308 after CS207?"},
+  
+  {"question": "I completed CS101 and CS102, suggest courses"},
+  {"question": "I completed CS102 and CS201, plan my next semester"},
+  {"question": "I completed CS207, suggest next courses"},
+  {"question": "Suggest courses after CS102"},
+  {"question": "Plan courses after CS201"},
+  
+  {"question": "What is minimum passing grade?"},
+  {"question": "What is maximum credits per semester?"},
+  {"question": "Can I retake a failed course?"},
+  {"question": "Is instructor approval allowed?"},
+  {"question": "What are academic policies?"},
+  
+  {"question": "What are requirements for Computer Science degree?"},
+  {"question": "What are requirements for AI specialization?"},
+  {"question": "How many electives are needed?"},
+  {"question": "What is minimum GPA required?"},
+  
+  {"question": "Can I take CS999?"},
+  {"question": "Suggest courses without telling completed courses"},
+  {"question": "What is placement policy?"},
+  {"question": "Can I skip prerequisites?"}
+]
